@@ -15,8 +15,8 @@ This repository documents my Python learning journey, from programming fundament
 
 ## Projects
 
-- Personal Information Generator
-- Basic Calculator
+- [Personal Information Generator](./01.Personal%20Information%20Generator)
+- [Basic Calculator](./02.%20Basic%20Calculator/)
 
 ## Long-Term Goal
 
