@@ -13,22 +13,12 @@ This repository documents my Python learning journey, from programming fundament
 - Develop quantitative financial models and trading strategies.
 - Build practical machine learning projects.
 
-## Topics
+## Projects
 
-- Python Fundamentals
-- Data Structures
-- Object-Oriented Programming
-- Algorithms
-- Mathematics and Statistics
-- Data Analysis
-- Quantitative Finance
-- Machine Learning
-- Personal Projects
+- Personal Information Generator
+- Basic Calculator
 
 ## Long-Term Goal
 
 To develop the mathematical, computational, and analytical skills required to become a Quantitative Researcher.
 
-## Status
-
-Currently learning and continuously improving.
