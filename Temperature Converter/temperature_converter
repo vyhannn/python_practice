@@ -1,0 +1,42 @@
+temperature = input("Enter the temperature: ")
+
+print("\n1. Celsius")
+print("2. Kelvin")
+print("3. Fahrenheit")
+input_unit = input("\nEnter the unit for the temperature you entered (1-3): ")
+
+print("\n----- Please choose the unit you want to convert to -----")
+print("1. Celsius")
+print("2. Kelvin")
+print("3. Fahrenheit")
+output_unit = input("\nEnter your choice (1-3): ")
+
+if input_unit == "1":
+    if output_unit == "1":
+        print(f"\nThe temperature in Celsius is: {temperature}°C")
+    elif output_unit == "2":
+        kelvin = float(temperature) + 273.15
+        print(f"\nThe temperature in Kelvin is: {kelvin:.2f}K")
+    elif output_unit == "3":
+        fahrenheit = (float(temperature) * 9/5 +32)
+        print(f"\nThe temperature in Fahrenheit is: {fahrenheit:.2f}°F")
+elif input_unit == "2":
+    if output_unit == "1":
+        celsius = float(temperature) - 273.15
+        print(f"\nThe temperature in Celsius is: {celsius:.2f}°C")
+    elif output_unit == "2":
+        print(f"\nThe temperature in Kelvin is: {temperature}K")
+    elif output_unit == "3":
+        fahrenheit = (float(temperature) - 273.15) * 9/5 +32
+        print(f"\nThe temperature in Fahrenheit is: {fahrenheit:.2f}°F")
+elif input_unit == "3":
+    if output_unit == "1":
+        celsius = (float(temperature) - 32) * 5/9
+        print(f"\nThe temperature in Celsius is: {celsius:.2f}°C")
+    elif output_unit == "2":
+        kelvin = (float(temperature) - 32) * 5/9 + 273.15
+        print(f"\nThe temperature in Kelvin is: {kelvin:.2f}K")
+    elif output_unit == "3":
+        print(f"\nThe temperature in Fahrenheit is: {temperature}°F")
+else:
+    print("\nInvalid input. Please enter a valid unit number (1-3).")
