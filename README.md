@@ -15,9 +15,11 @@ This repository documents my Python learning journey, from programming fundament
 
 ## Projects
 
+### Entry Projects
 - [Personal Information Generator](./01.Personal%20Information%20Generator)
 - [Basic Calculator](./02.%20Basic%20Calculator/)
 - [Temperature Converter](03.%20Temperature%20Converter)
+- [Compound Interest Calculator](04.%20Compound%20Interest%20Calculator)
 
 ## Long-Term Goal
 
