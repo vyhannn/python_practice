@@ -20,6 +20,7 @@ This repository documents my Python learning journey, from programming fundament
 - [Basic Calculator](./02.%20Basic%20Calculator/)
 - [Temperature Converter](03.%20Temperature%20Converter)
 - [Compound Interest Calculator](04.%20Compound%20Interest%20Calculator)
+- [Student Grade Calculator](05.%20Student%20Grade%20Calculator/)
 
 ## Long-Term Goal
 
