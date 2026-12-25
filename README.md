@@ -24,6 +24,7 @@ This repository documents my Python learning journey, from programming fundament
 
 ### Beginner
 - [Number Guessing Game](06.%20Number%20Guessing%20Game/)
+- [Rock Paper Scissors](07.%20Rock%20Paper%20Scissors/)
 
 ## Long-Term Goal
 
