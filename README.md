@@ -22,6 +22,9 @@ This repository documents my Python learning journey, from programming fundament
 - [Compound Interest Calculator](04.%20Compound%20Interest%20Calculator)
 - [Student Grade Calculator](05.%20Student%20Grade%20Calculator/)
 
+### Beginner
+- [Number Guessing Game](06.%20Number%20Guessing%20Game/)
+
 ## Long-Term Goal
 
 To develop the mathematical, computational, and analytical skills required to become a Quantitative Researcher.
