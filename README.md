@@ -21,10 +21,10 @@ This repository documents my Python learning journey, from programming fundament
 - [Temperature Converter](01.%20Entry%20Projects/Temperature%20Converter/)
 - [Compound Interest Calculator](01.%20Entry%20Projects/Compound%20Interest%20Calculator/)
 - [Student Grade Calculator](01.%20Entry%20Projects/Student%20Grade%20Calculator/)
+- [Number Guessing Game](01.%20Entry%20Projects/Number%20Guessing%20Game/)
+- [Rock Paper Scissors](01.%20Entry%20Projects/Rock%20Paper%20Scissors/)
 
 ### Beginner Projects
-- [Number Guessing Game](02.%20Beginner%20Projects/Number%20Guessing%20Game/)
-- [Rock Paper Scissors](02.%20Beginner%20Projects/Rock%20Paper%20Scissors/)
 - [Password Strength Checker](02.%20Beginner%20Projects/Password%20Strength%20Checker/)
 
 ## Long-Term Goal
